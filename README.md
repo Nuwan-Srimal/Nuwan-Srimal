@@ -77,7 +77,7 @@ A published application available through the Microsoft Store.
 
 ## 📈 Automated GitHub data
 
-The activity workflow requires a [WakaTime OAuth access token](https://wakatime.com/oauth) as the repository secret `WAKATIME_API_KEY`; a standard WakaTime API key returns HTTP 403.
+The activity workflow requires a [WakaTime OAuth access token](https://wakatime.com/oauth) as the repository secret `WAKATIME_OAUTH_TOKEN`; a standard WakaTime API key returns HTTP 403.
 
 <!--START_SECTION:waka-->
 **🐱 My GitHub Data** 

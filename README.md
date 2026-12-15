@@ -113,13 +113,6 @@ Sunday                   8 commits           ░░░░░░░░░░░�
 ```
 
 
-📊 **This Week I Spent My Time On** 
-
-```text
-💬 Programming Languages: 
-No Activity Tracked This Week
-```
-
 **I Mostly Code in JavaScript** 
 
 ```text
@@ -129,8 +122,6 @@ C#                       4 repos             ████░░░░░░░�
 CSS                      2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   08.70 % 
 TypeScript               1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   04.35 % 
 ```
-
-
 
 
  Last Updated on 01/11/2026 03:12:54 UTC

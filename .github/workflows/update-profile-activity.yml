@@ -12,11 +12,17 @@ jobs:
   update-readme:
     name: Update GitHub activity
     runs-on: ubuntu-latest
+    env:
+      WAKATIME_OAUTH_TOKEN: ${{ secrets.WAKATIME_OAUTH_TOKEN }}
     steps:
+      - name: Warn when WakaTime OAuth token is missing
+        if: ${{ env.WAKATIME_OAUTH_TOKEN == '' }}
+        run: echo "::warning::Set the WAKATIME_OAUTH_TOKEN repository secret to enable activity updates."
       - uses: anmol098/waka-readme-stats@master
+        if: ${{ env.WAKATIME_OAUTH_TOKEN != '' }}
         with:
           GH_TOKEN: ${{ secrets.GH_TOKEN }}
-          WAKATIME_API_KEY: ${{ secrets.WAKATIME_OAUTH_TOKEN }}
+          WAKATIME_API_KEY: ${{ env.WAKATIME_OAUTH_TOKEN }}
           SHOW_UPDATED_DATE: "True"
           SHOW_TOTAL_CODE_TIME: "False"
           SHOW_COMMIT: "True"

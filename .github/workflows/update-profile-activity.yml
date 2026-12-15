@@ -16,7 +16,7 @@ jobs:
       - uses: anmol098/waka-readme-stats@master
         with:
           GH_TOKEN: ${{ secrets.GH_TOKEN }}
-          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME_OAUTH_TOKEN }}
           SHOW_UPDATED_DATE: "True"
           SHOW_TOTAL_CODE_TIME: "False"
           SHOW_COMMIT: "True"
